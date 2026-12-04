@@ -1,0 +1,39 @@
+** Drc report for drone_control_board.kicad_pcb **
+** Created on 2026-11-03T22:45:25+0900 **
+** Report includes: エラー **
+
+** Found 5 DRC violations **
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー F.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    ローカル オーバーライド; error
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+    @(88.8625 mm, 107.5000 mm): パッド 2 [GND] - C3 ( F.Cu 上)
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー B.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    ローカル オーバーライド; error
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+    @(96.5000 mm, 94.5000 mm): PTHパッド 5 [GND] (J13)
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー F.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    ローカル オーバーライド; error
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+    @(112.6125 mm, 103.7500 mm): パッド 1 [GND] - C7 ( F.Cu 上)
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー F.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    ローカル オーバーライド; error
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+    @(118.6375 mm, 92.5000 mm): パッド 2 [GND] - U3 ( F.Cu 上)
+[starved_thermal]: ゾーンへのサーマルリリーフ接続が不完全 (レイヤー F.Cu; ゾーン 最小スポーク数: 2; 現状 1)
+    ローカル オーバーライド; error
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+    @(82.3875 mm, 103.5000 mm): パッド 2 [GND] - C6 ( F.Cu 上)
+
+** Found 2 unconnected pads **
+[unconnected_items]: アイテム間の接続が見つからない
+    ローカル オーバーライド; error
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+[unconnected_items]: アイテム間の接続が見つからない
+    ローカル オーバーライド; error
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+    @(49.5000 mm, 134.5000 mm): ゾーン [GND] F.Cu と B.Cu 上, 優先度 0
+
+** Found 0 Footprint errors **
+
+** End of Report **

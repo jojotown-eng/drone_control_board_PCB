@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'MF_563'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Marushin Electric", "MF-563" (!) = "", "MF563", "Other", "", "", "", "", "-55~+85, 4A, 250V, 35m, Mini FUSE HOLDERS Plastic Black", "http://www.est-marushin.co.jp/pdf/FH.pdf", "13 mm"
+END_PART
+
+END.

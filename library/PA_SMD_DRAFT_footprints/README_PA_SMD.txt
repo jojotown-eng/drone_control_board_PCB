@@ -1,0 +1,1 @@
+JST SMxxB-PASS-TB draft reference footprints (2/3/4/5/7P). NOT production verified. Dimensions and anchor pad positions are preliminary. Check JST ePA-F.pdf page 4 and exact product drawing before ordering boards. In KiCad: Preferences > Manage Footprint Libraries > Add Existing Library > select PA_SMD_DRAFT.pretty.

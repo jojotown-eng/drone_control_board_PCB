@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MF-563
+D -55~+85, 4A, 250V, 35m, Mini FUSE HOLDERS Plastic Black
+K
+F http://www.est-marushin.co.jp/pdf/FH.pdf
+$ENDCMP
+#
+#End Doc Library

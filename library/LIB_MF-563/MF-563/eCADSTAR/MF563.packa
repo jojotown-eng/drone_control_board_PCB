@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "MF-563"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2023-11-18-06:22:04)
+    (mountForm default
+        (footprintRef "MF563")
+        (spec "System")
+    )
+)
